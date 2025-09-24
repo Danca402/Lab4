@@ -11,10 +11,36 @@ Write a program to compute it with the first 20 terms! Note that the factorial c
 Hint: if you have used nested loops, try to simplify your solution! A single loop is enough to solve the problem.*/
 
 #include<stdio.h>
+int factorial(int m){
+    double fact=1;
+    for(int i=1; i<=m; i++){
+        fact= fact * i;
+    }
+    return fact;
+}
+
 
 int main()
 {
+    float n=0.0;
 
-
+    for(int i=0; i<20; i++){
+        n+= (1.0/factorial(i));
+    }
+    
+    
+    float e=0.0;
+    for(int i=0; i<20; i++){
+        double act=0;
+        for(int j=0; j<=i;j++){
+            double g=1;
+            g*=j;
+            act = g;
+        }
+        e += 1.0/act;
+    }
+    
+    printf("Euler's number approximation with the first 20 terms: %f\n",n);
+    printf("Euler's number approximation with the first 20 terms: %f\n",e);
 
 }
