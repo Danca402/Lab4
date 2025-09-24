@@ -15,7 +15,13 @@ Print the pruduct.*/
 #include<stdio.h>
 
 int main(){
-
-
-
+int n=10;
+int fact=1;
+while(n>=2){
+    fact= fact* n;
+    n--;
+    printf("%d ", fact);
+}
+//printf("Hello World");
+return 0;
 }
