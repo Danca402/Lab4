@@ -8,7 +8,22 @@ Hint: Sum of divisors implies applying summation: a loop, and summing in the acc
 #include <stdio.h>
 
 int main(){
+int num;
+int szum=0;
+printf("Please give me a number! ");
+scanf("%d",&num);
+for(int i=1; i<num; i++){
+    if(num%i==0){
+        szum+=i;
+    }
+}
+printf("The sum of divisors of your number is %d\n", szum);
+if(szum == num){
+    printf("Your number is a perfect number! :)\n");
+}
+else{
+    printf("Sadly it is not a perfect number. :(\n");
+}
 
-
-
+return 0;
 }
