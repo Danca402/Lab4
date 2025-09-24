@@ -11,6 +11,16 @@ Identify the repeating pattern in the formula, and write a program to evaluate i
 #include<stdio.h>
 
 int main(){
+    int n;
+    printf("Pi/2 approximation.\nHow accurate approximation do you want? ");
+    scanf("%d", &n);
+    float pia = 1.0;
+    for(int i=2; i<=n*2; i=i+2){
+        float up = i*i;
+        float low = (i-1)*(i+1);        //overkill 
+        pia *= up/low;                  //pia *= (1.0*(i*i)/((i-1)*(i+1))); should be good
+    }
+    printf("The approximation by %d factors pi: %f, pi/2: %f",n,pia*2, pia);
 
 
 return 0;
